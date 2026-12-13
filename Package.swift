@@ -12,21 +12,21 @@ let package = Package(
         .visionOS(.v27),
     ],
     products: [
-        .library(name: "ITU-R", targets: ["ITU-R"])
+        .library(name: "ITU R", targets: ["ITU R"])
     ],
     dependencies: [
         .package(url: "https://github.com/rule-codes/itu", branch: "main")
     ],
     targets: [
         .target(
-            name: "ITU-R",
+            name: "ITU R",
             dependencies: [
                 .product(name: "ITU", package: "itu")
             ]
         ),
         .testTarget(
-            name: "ITU-R Tests",
-            dependencies: [.target(name: "ITU-R")]
+            name: "ITU R Tests",
+            dependencies: [.target(name: "ITU R")]
         ),
     ],
     swiftLanguageModes: [.v6]
