@@ -15,13 +15,13 @@ let package = Package(
         .library(name: "ITU R", targets: ["ITU R"])
     ],
     dependencies: [
-        .package(url: "https://github.com/rule-codes/itu", branch: "main")
+        .package(url: "https://github.com/rule-codes/itu-publications", branch: "main")
     ],
     targets: [
         .target(
             name: "ITU R",
             dependencies: [
-                .product(name: "ITU", package: "itu")
+                .product(name: "ITU", package: "itu-publications")
             ]
         ),
         .testTarget(
